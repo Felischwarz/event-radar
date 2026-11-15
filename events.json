@@ -422,8 +422,8 @@
   "url": "https://www.bitsandpretzels.com/",
   "deadlines": [],
   "relevance": 3,
-  "why": "Wichtigstes Founder-Event DE, München + Freunde. Datum laut Listings (nicht offiziell bestätigt) 27.–29.9.2027.",
-  "confirmed": false
+  "why": "Wichtigstes Founder-Event DE (Investor Summit), München + Freunde. Datum 27.–29.9.2027 jetzt auf der offiziellen Ticketseite bestätigt.",
+  "confirmed": true
  },
  {
   "id": "ai-tinkerers-paris",
@@ -552,5 +552,21 @@
   "relevance": 3,
   "why": "Publishing-/Investoren-Treffen direkt vor der Paris Games Week, in Paris – genau die Games-VCs, die FLAIR braucht. Datum aus einer Quelle, offizielle Seite nicht erreichbar.",
   "confirmed": false
+ },
+ {
+  "id": "twitchcon-europe-berlin-2027",
+  "title": "TwitchCon Europe 2027",
+  "start": "2027-05-22",
+  "end": "2027-05-23",
+  "city": "Berlin",
+  "country": "DE",
+  "category": "gaming",
+  "price_eur": null,
+  "cheap_access": "Preis noch offen; ggf. Volunteer-/Creator-Zugang prüfen",
+  "url": "https://www.berlin.de/gamescapital/events/twitch-con-europe-2027-1656703.en.php",
+  "deadlines": [],
+  "relevance": 1,
+  "why": "Streamer-/Community-Event in Berlin; nützlich für Playtester und Creator-Kontakte für FLAIR, aber kein Investoren-Fokus.",
+  "confirmed": true
  }
 ]
