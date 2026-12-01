@@ -568,5 +568,21 @@
   "relevance": 1,
   "why": "Streamer-/Community-Event in Berlin; nützlich für Playtester und Creator-Kontakte für FLAIR, aber kein Investoren-Fokus.",
   "confirmed": true
+ },
+ {
+  "id": "games-ground-berlin-2027",
+  "title": "Games Ground Berlin 2027",
+  "start": "2027-11-11",
+  "end": "2027-11-14",
+  "city": "Berlin",
+  "country": "DE",
+  "category": "gaming",
+  "price_eur": null,
+  "cheap_access": "B2B-Tage + Publikumstage; Preise später prüfen, Volunteer/Indie-Showcase anfragen",
+  "url": "https://gamesground.de/",
+  "deadlines": [],
+  "relevance": 3,
+  "why": "Berliner Games-Festival mit Publishern, Investoren und Indie-Showcase – nach dem Umzug nach Berlin ideal für FLAIR. Termin laut berlin.de-Listing, offiziell noch nicht bestätigt.",
+  "confirmed": false
  }
 ]
