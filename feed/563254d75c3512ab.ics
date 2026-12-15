@@ -8,69 +8,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dauphine-digital-days-2026@event-radar
-DTSTAMP:20261201T060351Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261127
-SUMMARY:★ Dauphine Digital Days – IA et société
-TRANSP:TRANSPARENT
-DESCRIPTION:★ ai · Paris · kostenlos\n\nLokales AI-Event\, eher akadem
- isch. Nur Networking-Filler.\n\nGünstig rein: Uni-Event\, vermutlich kos
- tenlos\n\nhttps://dauphine.psl.eu/dauphine/media-et-communication/article
- /le-hackathon-des-dauphine-digital-days
-LOCATION:Paris\, FR
-URL:https://dauphine.psl.eu/dauphine/media-et-communication/article/le-hac
- kathon-des-dauphine-digital-days
-END:VEVENT
-BEGIN:VEVENT
-UID:hackatum-2026@event-radar
-DTSTAMP:20261201T060351Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261130
-SUMMARY:★★ hackaTUM 2026
-TRANSP:TRANSPARENT
-DESCRIPTION:★★ hackathon · München · kostenlos\n\nEiner der größt
- en EU-Hackathons\, Münchner Startup-Ökosystem\; Netzwerk + mögliche Co
- -Founder\, kombinierbar mit Freunde-Besuch.\n\nGünstig rein: Kostenlos i
- nkl. Verpflegung\; bei Freunden schlafen\n\nhttps://hack.tum.de/
-LOCATION:München\, DE
-URL:https://hack.tum.de/
-END:VEVENT
-BEGIN:VEVENT
-UID:adopt-ai-hackathons-2026@event-radar
-DTSTAMP:20261201T060351Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261205
-SUMMARY:★★ Adopt AI Hackathons @ Grand Palais
-TRANSP:TRANSPARENT
-DESCRIPTION:★★ hackathon · Paris · Preis unbekannt\n\nGroßes AI-Eve
- nt in Paris neben Adopt AI Summit\; Fokus Public Sector/Enterprise\, aber
-  Sichtbarkeit.\n\nGünstig rein: Teilnahmebedingungen prüfen (eher Studi
- erende/Institutionen)\n\nhttps://www.createwith.com/event/paris-adopt-ai-
- hackathons-2026-dec-2026
-LOCATION:Paris\, FR
-URL:https://www.createwith.com/event/paris-adopt-ai-hackathons-2026-dec-20
- 26
-END:VEVENT
-BEGIN:VEVENT
-UID:adopt-ai-hackathons-2026-r1@event-radar
-DTSTAMP:20261201T060351Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:⏰ Adopt AI Hackathons @ Grand Palais in 1 Tag
-TRANSP:TRANSPARENT
-DESCRIPTION:★★ hackathon · Paris · Preis unbekannt\n\nGroßes AI-Eve
- nt in Paris neben Adopt AI Summit\; Fokus Public Sector/Enterprise\, aber
-  Sichtbarkeit.\n\nGünstig rein: Teilnahmebedingungen prüfen (eher Studi
- erende/Institutionen)\n\nhttps://www.createwith.com/event/paris-adopt-ai-
- hackathons-2026-dec-2026
-LOCATION:Paris\, FR
-URL:https://www.createwith.com/event/paris-adopt-ai-hackathons-2026-dec-20
- 26
-END:VEVENT
-BEGIN:VEVENT
 UID:pg-connects-london-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270120
 SUMMARY:★ Pocket Gamer Connects London 2027
@@ -83,7 +22,7 @@ URL:https://www.pgconnects.com/london/
 END:VEVENT
 BEGIN:VEVENT
 UID:pg-connects-london-2027-r21@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:⏰ Pocket Gamer Connects London 2027 in 3 Wochen – Reise/Ticket
@@ -97,121 +36,121 @@ URL:https://www.pgconnects.com/london/
 END:VEVENT
 BEGIN:VEVENT
 UID:global-game-jam-2027@event-radar
-DTSTAMP:20261201T060351Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270126
+DTSTAMP:20261215T060328Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
 SUMMARY:★★★ Global Game Jam 2027
 TRANSP:TRANSPARENT
 DESCRIPTION:★★★ hackathon · Paris/Berlin (lokale Site) · kostenlos
- \n\n48h-Jam: AI-Mechanik prototypen und Gamedevs in Berlin kennenlernen.\
- n\nGünstig rein: Lokale Sites meist kostenlos\n\nDeadlines:\n• 2027-01
- -09: Lokale Jam-Site wählen & registrieren\n\nhttps://globalgamejam.org/
+ \n\nOffizielles Jam-Fenster 25.–31.1.2027\; 48h-Jam in Paris (La Gare X
+ P) bzw. Berlin (Kolibri Games) – ideal\, um eine AI-Mechanik für FLAIR
+  zu prototypen und Gamedevs/Playtester zu treffen.\n\nGünstig rein: Loka
+ le Sites kostenlos: Paris (Game Jam XP Cube\, La Gare XP\, 29.–31.1.\, 
+ kostenlos\, 18+) und Berlin (Kolibri Games) – Berlin-Termin noch prüfe
+ n.\n\nDeadlines:\n• 2026-12-01: Jammer-Registrierung auf globalgamejam.
+ org geöffnet (lokale Site-Anmeldung zusätzlich)\n\nhttps://globalgameja
+ m.org/
 LOCATION:Paris/Berlin (lokale Site)\, DE
 URL:https://globalgamejam.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:global-game-jam-2027-r42@event-radar
-DTSTAMP:20261201T060351Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261215T060328Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 SUMMARY:⏰ Global Game Jam 2027 in 6 Wochen – Reise/Ticket klären
 TRANSP:TRANSPARENT
 DESCRIPTION:★★★ hackathon · Paris/Berlin (lokale Site) · kostenlos
- \n\n48h-Jam: AI-Mechanik prototypen und Gamedevs in Berlin kennenlernen.\
- n\nGünstig rein: Lokale Sites meist kostenlos\n\nDeadlines:\n• 2027-01
- -09: Lokale Jam-Site wählen & registrieren\n\nhttps://globalgamejam.org/
+ \n\nOffizielles Jam-Fenster 25.–31.1.2027\; 48h-Jam in Paris (La Gare X
+ P) bzw. Berlin (Kolibri Games) – ideal\, um eine AI-Mechanik für FLAIR
+  zu prototypen und Gamedevs/Playtester zu treffen.\n\nGünstig rein: Loka
+ le Sites kostenlos: Paris (Game Jam XP Cube\, La Gare XP\, 29.–31.1.\, 
+ kostenlos\, 18+) und Berlin (Kolibri Games) – Berlin-Termin noch prüfe
+ n.\n\nDeadlines:\n• 2026-12-01: Jammer-Registrierung auf globalgamejam.
+ org geöffnet (lokale Site-Anmeldung zusätzlich)\n\nhttps://globalgameja
+ m.org/
 LOCATION:Paris/Berlin (lokale Site)\, DE
 URL:https://globalgamejam.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:global-game-jam-2027-r28@event-radar
-DTSTAMP:20261201T060351Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTAMP:20261215T060328Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 SUMMARY:⏰ Global Game Jam 2027 in 4 Wochen – Reise/Ticket klären
 TRANSP:TRANSPARENT
 DESCRIPTION:★★★ hackathon · Paris/Berlin (lokale Site) · kostenlos
- \n\n48h-Jam: AI-Mechanik prototypen und Gamedevs in Berlin kennenlernen.\
- n\nGünstig rein: Lokale Sites meist kostenlos\n\nDeadlines:\n• 2027-01
- -09: Lokale Jam-Site wählen & registrieren\n\nhttps://globalgamejam.org/
+ \n\nOffizielles Jam-Fenster 25.–31.1.2027\; 48h-Jam in Paris (La Gare X
+ P) bzw. Berlin (Kolibri Games) – ideal\, um eine AI-Mechanik für FLAIR
+  zu prototypen und Gamedevs/Playtester zu treffen.\n\nGünstig rein: Loka
+ le Sites kostenlos: Paris (Game Jam XP Cube\, La Gare XP\, 29.–31.1.\, 
+ kostenlos\, 18+) und Berlin (Kolibri Games) – Berlin-Termin noch prüfe
+ n.\n\nDeadlines:\n• 2026-12-01: Jammer-Registrierung auf globalgamejam.
+ org geöffnet (lokale Site-Anmeldung zusätzlich)\n\nhttps://globalgameja
+ m.org/
 LOCATION:Paris/Berlin (lokale Site)\, DE
 URL:https://globalgamejam.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:global-game-jam-2027-r14@event-radar
-DTSTAMP:20261201T060351Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+DTSTAMP:20261215T060328Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
 SUMMARY:⏰ Global Game Jam 2027 in 2 Wochen – Reise/Ticket klären
 TRANSP:TRANSPARENT
 DESCRIPTION:★★★ hackathon · Paris/Berlin (lokale Site) · kostenlos
- \n\n48h-Jam: AI-Mechanik prototypen und Gamedevs in Berlin kennenlernen.\
- n\nGünstig rein: Lokale Sites meist kostenlos\n\nDeadlines:\n• 2027-01
- -09: Lokale Jam-Site wählen & registrieren\n\nhttps://globalgamejam.org/
+ \n\nOffizielles Jam-Fenster 25.–31.1.2027\; 48h-Jam in Paris (La Gare X
+ P) bzw. Berlin (Kolibri Games) – ideal\, um eine AI-Mechanik für FLAIR
+  zu prototypen und Gamedevs/Playtester zu treffen.\n\nGünstig rein: Loka
+ le Sites kostenlos: Paris (Game Jam XP Cube\, La Gare XP\, 29.–31.1.\, 
+ kostenlos\, 18+) und Berlin (Kolibri Games) – Berlin-Termin noch prüfe
+ n.\n\nDeadlines:\n• 2026-12-01: Jammer-Registrierung auf globalgamejam.
+ org geöffnet (lokale Site-Anmeldung zusätzlich)\n\nhttps://globalgameja
+ m.org/
 LOCATION:Paris/Berlin (lokale Site)\, DE
 URL:https://globalgamejam.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:global-game-jam-2027-r7@event-radar
-DTSTAMP:20261201T060351Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
+DTSTAMP:20261215T060328Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
 SUMMARY:⏰ Global Game Jam 2027 in 1 Woche
 TRANSP:TRANSPARENT
 DESCRIPTION:★★★ hackathon · Paris/Berlin (lokale Site) · kostenlos
- \n\n48h-Jam: AI-Mechanik prototypen und Gamedevs in Berlin kennenlernen.\
- n\nGünstig rein: Lokale Sites meist kostenlos\n\nDeadlines:\n• 2027-01
- -09: Lokale Jam-Site wählen & registrieren\n\nhttps://globalgamejam.org/
+ \n\nOffizielles Jam-Fenster 25.–31.1.2027\; 48h-Jam in Paris (La Gare X
+ P) bzw. Berlin (Kolibri Games) – ideal\, um eine AI-Mechanik für FLAIR
+  zu prototypen und Gamedevs/Playtester zu treffen.\n\nGünstig rein: Loka
+ le Sites kostenlos: Paris (Game Jam XP Cube\, La Gare XP\, 29.–31.1.\, 
+ kostenlos\, 18+) und Berlin (Kolibri Games) – Berlin-Termin noch prüfe
+ n.\n\nDeadlines:\n• 2026-12-01: Jammer-Registrierung auf globalgamejam.
+ org geöffnet (lokale Site-Anmeldung zusätzlich)\n\nhttps://globalgameja
+ m.org/
 LOCATION:Paris/Berlin (lokale Site)\, DE
 URL:https://globalgamejam.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:global-game-jam-2027-r1@event-radar
-DTSTAMP:20261201T060351Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
+DTSTAMP:20261215T060328Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
 SUMMARY:⏰ Global Game Jam 2027 in 1 Tag
 TRANSP:TRANSPARENT
 DESCRIPTION:★★★ hackathon · Paris/Berlin (lokale Site) · kostenlos
- \n\n48h-Jam: AI-Mechanik prototypen und Gamedevs in Berlin kennenlernen.\
- n\nGünstig rein: Lokale Sites meist kostenlos\n\nDeadlines:\n• 2027-01
- -09: Lokale Jam-Site wählen & registrieren\n\nhttps://globalgamejam.org/
-LOCATION:Paris/Berlin (lokale Site)\, DE
-URL:https://globalgamejam.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:global-game-jam-2027-dl-e7a40203@event-radar
-DTSTAMP:20261201T060351Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:🎟 Lokale Jam-Site wählen & registrieren – Global Game Jam 20
- 27
-TRANSP:TRANSPARENT
-DESCRIPTION:★★★ hackathon · Paris/Berlin (lokale Site) · kostenlos
- \n\n48h-Jam: AI-Mechanik prototypen und Gamedevs in Berlin kennenlernen.\
- n\nGünstig rein: Lokale Sites meist kostenlos\n\nDeadlines:\n• 2027-01
- -09: Lokale Jam-Site wählen & registrieren\n\nhttps://globalgamejam.org/
-LOCATION:Paris/Berlin (lokale Site)\, DE
-URL:https://globalgamejam.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:global-game-jam-2027-dl-e7a40203-pre@event-radar
-DTSTAMP:20261201T060351Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-SUMMARY:⏰ in 5 Tagen: Lokale Jam-Site wählen & registrieren – Global 
- Game Jam 2027
-TRANSP:TRANSPARENT
-DESCRIPTION:★★★ hackathon · Paris/Berlin (lokale Site) · kostenlos
- \n\n48h-Jam: AI-Mechanik prototypen und Gamedevs in Berlin kennenlernen.\
- n\nGünstig rein: Lokale Sites meist kostenlos\n\nDeadlines:\n• 2027-01
- -09: Lokale Jam-Site wählen & registrieren\n\nhttps://globalgamejam.org/
+ \n\nOffizielles Jam-Fenster 25.–31.1.2027\; 48h-Jam in Paris (La Gare X
+ P) bzw. Berlin (Kolibri Games) – ideal\, um eine AI-Mechanik für FLAIR
+  zu prototypen und Gamedevs/Playtester zu treffen.\n\nGünstig rein: Loka
+ le Sites kostenlos: Paris (Game Jam XP Cube\, La Gare XP\, 29.–31.1.\, 
+ kostenlos\, 18+) und Berlin (Kolibri Games) – Berlin-Termin noch prüfe
+ n.\n\nDeadlines:\n• 2026-12-01: Jammer-Registrierung auf globalgamejam.
+ org geöffnet (lokale Site-Anmeldung zusätzlich)\n\nhttps://globalgameja
+ m.org/
 LOCATION:Paris/Berlin (lokale Site)\, DE
 URL:https://globalgamejam.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:quo-vadis-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270218
 SUMMARY:★★★ Quo Vadis 2027 (Berlin)
@@ -225,7 +164,7 @@ URL:https://www.quovadis-conference.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:quo-vadis-2027-r56@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:⏰ Quo Vadis 2027 (Berlin) in 8 Wochen – Reise/Ticket klären
@@ -239,7 +178,7 @@ URL:https://www.quovadis-conference.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:quo-vadis-2027-r42@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:⏰ Quo Vadis 2027 (Berlin) in 6 Wochen – Reise/Ticket klären
@@ -253,7 +192,7 @@ URL:https://www.quovadis-conference.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:quo-vadis-2027-r28@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:⏰ Quo Vadis 2027 (Berlin) in 4 Wochen – Reise/Ticket klären
@@ -267,7 +206,7 @@ URL:https://www.quovadis-conference.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:quo-vadis-2027-r14@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:⏰ Quo Vadis 2027 (Berlin) in 2 Wochen – Reise/Ticket klären
@@ -281,7 +220,7 @@ URL:https://www.quovadis-conference.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:quo-vadis-2027-r7@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:⏰ Quo Vadis 2027 (Berlin) in 1 Woche
@@ -295,7 +234,7 @@ URL:https://www.quovadis-conference.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:quo-vadis-2027-r1@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:⏰ Quo Vadis 2027 (Berlin) in 1 Tag
@@ -309,7 +248,7 @@ URL:https://www.quovadis-conference.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:gdc-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270306
 SUMMARY:★ GDC 2027
@@ -324,7 +263,7 @@ URL:https://gdconf.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:gdc-2027-r21@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:⏰ GDC 2027 in 3 Wochen – Reise/Ticket klären
@@ -339,7 +278,7 @@ URL:https://gdconf.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:gg-bavaria-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270308
 SUMMARY:★ GG Bavaria 2027 (?)
@@ -353,7 +292,7 @@ URL:https://medien-bayern.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:gg-bavaria-2027-r21@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:⏰ GG Bavaria 2027 in 3 Wochen – Reise/Ticket klären
@@ -367,7 +306,7 @@ URL:https://medien-bayern.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:hub-berlin-transform-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270319
 SUMMARY:★ TRANSFORM by Hub Berlin 2027
@@ -380,7 +319,7 @@ URL:https://hub.berlin/
 END:VEVENT
 BEGIN:VEVENT
 UID:hub-berlin-transform-2027-r21@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:⏰ TRANSFORM by Hub Berlin 2027 in 3 Wochen – Reise/Ticket klä
@@ -394,7 +333,7 @@ URL:https://hub.berlin/
 END:VEVENT
 BEGIN:VEVENT
 UID:german-dev-days-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270327
 SUMMARY:★★ German Dev Days 2027 (?)
@@ -408,7 +347,7 @@ URL:https://germandevdays.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:german-dev-days-2027-r42@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:⏰ German Dev Days 2027 in 6 Wochen – Reise/Ticket klären
@@ -422,7 +361,7 @@ URL:https://germandevdays.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:german-dev-days-2027-r21@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:⏰ German Dev Days 2027 in 3 Wochen – Reise/Ticket klären
@@ -436,7 +375,7 @@ URL:https://germandevdays.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:german-dev-days-2027-r7@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:⏰ German Dev Days 2027 in 1 Woche
@@ -450,7 +389,7 @@ URL:https://germandevdays.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:reboot-develop-blue-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270426
 SUMMARY:★ Reboot Develop Blue 2027
@@ -463,7 +402,7 @@ URL:https://www.rebootdevelop.hr/
 END:VEVENT
 BEGIN:VEVENT
 UID:reboot-develop-blue-2027-r21@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:⏰ Reboot Develop Blue 2027 in 3 Wochen – Reise/Ticket klären
@@ -476,7 +415,7 @@ URL:https://www.rebootdevelop.hr/
 END:VEVENT
 BEGIN:VEVENT
 UID:omr-festival-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270506
 SUMMARY:★ OMR Festival 2027
@@ -489,7 +428,7 @@ URL:https://omr.com/en/events/festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:omr-festival-2027-r21@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:⏰ OMR Festival 2027 in 3 Wochen – Reise/Ticket klären
@@ -502,7 +441,7 @@ URL:https://omr.com/en/events/festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:a-maze-berlin-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270509
 SUMMARY:★★★ A MAZE. / Berlin 2027
@@ -516,7 +455,7 @@ URL:https://amaze-berlin.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:a-maze-berlin-2027-r56@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:⏰ A MAZE. / Berlin 2027 in 8 Wochen – Reise/Ticket klären
@@ -530,7 +469,7 @@ URL:https://amaze-berlin.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:a-maze-berlin-2027-r42@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:⏰ A MAZE. / Berlin 2027 in 6 Wochen – Reise/Ticket klären
@@ -544,7 +483,7 @@ URL:https://amaze-berlin.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:a-maze-berlin-2027-r28@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:⏰ A MAZE. / Berlin 2027 in 4 Wochen – Reise/Ticket klären
@@ -558,7 +497,7 @@ URL:https://amaze-berlin.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:a-maze-berlin-2027-r14@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:⏰ A MAZE. / Berlin 2027 in 2 Wochen – Reise/Ticket klären
@@ -572,7 +511,7 @@ URL:https://amaze-berlin.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:a-maze-berlin-2027-r7@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:⏰ A MAZE. / Berlin 2027 in 1 Woche
@@ -586,7 +525,7 @@ URL:https://amaze-berlin.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:a-maze-berlin-2027-r1@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:⏰ A MAZE. / Berlin 2027 in 1 Tag
@@ -600,7 +539,7 @@ URL:https://amaze-berlin.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:rise-of-ai-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:★ Rise of AI 2027
@@ -613,7 +552,7 @@ URL:https://riseof.ai/
 END:VEVENT
 BEGIN:VEVENT
 UID:rise-of-ai-2027-r21@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:⏰ Rise of AI 2027 in 3 Wochen – Reise/Ticket klären
@@ -626,7 +565,7 @@ URL:https://riseof.ai/
 END:VEVENT
 BEGIN:VEVENT
 UID:nordic-game-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270524
 SUMMARY:★ Nordic Game 2027
@@ -639,7 +578,7 @@ URL:https://nordicgame.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:nordic-game-2027-r21@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:⏰ Nordic Game 2027 in 3 Wochen – Reise/Ticket klären
@@ -652,7 +591,7 @@ URL:https://nordicgame.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:tech-open-air-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270605
 SUMMARY:★★ Tech Open Air Berlin 2027 (?)
@@ -665,7 +604,7 @@ URL:https://toa.berlin/
 END:VEVENT
 BEGIN:VEVENT
 UID:tech-open-air-2027-r42@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:⏰ Tech Open Air Berlin 2027 in 6 Wochen – Reise/Ticket klären
@@ -678,7 +617,7 @@ URL:https://toa.berlin/
 END:VEVENT
 BEGIN:VEVENT
 UID:tech-open-air-2027-r21@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:⏰ Tech Open Air Berlin 2027 in 3 Wochen – Reise/Ticket klären
@@ -691,7 +630,7 @@ URL:https://toa.berlin/
 END:VEVENT
 BEGIN:VEVENT
 UID:tech-open-air-2027-r7@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:⏰ Tech Open Air Berlin 2027 in 1 Woche
@@ -704,7 +643,7 @@ URL:https://toa.berlin/
 END:VEVENT
 BEGIN:VEVENT
 UID:vivatech-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270620
 SUMMARY:★★ VivaTech 2027
@@ -718,7 +657,7 @@ URL:https://vivatechnology.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:vivatech-2027-r7@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:⏰ VivaTech 2027 in 1 Woche
@@ -732,7 +671,7 @@ URL:https://vivatechnology.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:vivatech-2027-r1@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:⏰ VivaTech 2027 in 1 Tag
@@ -746,7 +685,7 @@ URL:https://vivatechnology.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:raise-summit-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270709
 SUMMARY:★ RAISE Summit 2027
@@ -759,7 +698,7 @@ URL:https://www.raisesummit.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:raise-summit-2027-r3@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
 SUMMARY:⏰ RAISE Summit 2027 in 3 Tagen
@@ -772,7 +711,7 @@ URL:https://www.raisesummit.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:gamescom-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270830
 SUMMARY:★★★ gamescom + devcom 2027
@@ -787,7 +726,7 @@ URL:https://www.gamescom.global/
 END:VEVENT
 BEGIN:VEVENT
 UID:gamescom-2027-r56@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:⏰ gamescom + devcom 2027 in 8 Wochen – Reise/Ticket klären
@@ -802,7 +741,7 @@ URL:https://www.gamescom.global/
 END:VEVENT
 BEGIN:VEVENT
 UID:gamescom-2027-r42@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270713
 SUMMARY:⏰ gamescom + devcom 2027 in 6 Wochen – Reise/Ticket klären
@@ -817,7 +756,7 @@ URL:https://www.gamescom.global/
 END:VEVENT
 BEGIN:VEVENT
 UID:gamescom-2027-r28@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:⏰ gamescom + devcom 2027 in 4 Wochen – Reise/Ticket klären
@@ -832,7 +771,7 @@ URL:https://www.gamescom.global/
 END:VEVENT
 BEGIN:VEVENT
 UID:gamescom-2027-r14@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270809
 DTEND;VALUE=DATE:20270810
 SUMMARY:⏰ gamescom + devcom 2027 in 2 Wochen – Reise/Ticket klären
@@ -847,7 +786,7 @@ URL:https://www.gamescom.global/
 END:VEVENT
 BEGIN:VEVENT
 UID:gamescom-2027-r7@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270816
 DTEND;VALUE=DATE:20270817
 SUMMARY:⏰ gamescom + devcom 2027 in 1 Woche
@@ -862,7 +801,7 @@ URL:https://www.gamescom.global/
 END:VEVENT
 BEGIN:VEVENT
 UID:gamescom-2027-r1@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:⏰ gamescom + devcom 2027 in 1 Tag
@@ -877,7 +816,7 @@ URL:https://www.gamescom.global/
 END:VEVENT
 BEGIN:VEVENT
 UID:bits-and-pretzels-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20270930
 SUMMARY:★★★ Bits & Pretzels 2027
@@ -892,7 +831,7 @@ URL:https://www.bitsandpretzels.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:bits-and-pretzels-2027-r56@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270803
 SUMMARY:⏰ Bits & Pretzels 2027 in 8 Wochen – Reise/Ticket klären
@@ -907,7 +846,7 @@ URL:https://www.bitsandpretzels.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:bits-and-pretzels-2027-r42@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270816
 DTEND;VALUE=DATE:20270817
 SUMMARY:⏰ Bits & Pretzels 2027 in 6 Wochen – Reise/Ticket klären
@@ -922,7 +861,7 @@ URL:https://www.bitsandpretzels.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:bits-and-pretzels-2027-r28@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270831
 SUMMARY:⏰ Bits & Pretzels 2027 in 4 Wochen – Reise/Ticket klären
@@ -937,7 +876,7 @@ URL:https://www.bitsandpretzels.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:bits-and-pretzels-2027-r14@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270914
 SUMMARY:⏰ Bits & Pretzels 2027 in 2 Wochen – Reise/Ticket klären
@@ -952,7 +891,7 @@ URL:https://www.bitsandpretzels.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:bits-and-pretzels-2027-r7@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270921
 SUMMARY:⏰ Bits & Pretzels 2027 in 1 Woche
@@ -967,7 +906,7 @@ URL:https://www.bitsandpretzels.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:bits-and-pretzels-2027-r1@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:⏰ Bits & Pretzels 2027 in 1 Tag
@@ -982,7 +921,7 @@ URL:https://www.bitsandpretzels.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:twitchcon-europe-berlin-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
 SUMMARY:★ TwitchCon Europe 2027
@@ -998,7 +937,7 @@ URL:https://www.berlin.de/gamescapital/events/twitch-con-europe-2027-16567
 END:VEVENT
 BEGIN:VEVENT
 UID:twitchcon-europe-berlin-2027-r21@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:⏰ TwitchCon Europe 2027 in 3 Wochen – Reise/Ticket klären
@@ -1014,7 +953,7 @@ URL:https://www.berlin.de/gamescapital/events/twitch-con-europe-2027-16567
 END:VEVENT
 BEGIN:VEVENT
 UID:games-ground-berlin-2027@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271115
 SUMMARY:★★★ Games Ground Berlin 2027 (?)
@@ -1030,7 +969,7 @@ URL:https://gamesground.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:games-ground-berlin-2027-r56@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:⏰ Games Ground Berlin 2027 in 8 Wochen – Reise/Ticket klären
@@ -1046,7 +985,7 @@ URL:https://gamesground.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:games-ground-berlin-2027-r42@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:⏰ Games Ground Berlin 2027 in 6 Wochen – Reise/Ticket klären
@@ -1062,7 +1001,7 @@ URL:https://gamesground.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:games-ground-berlin-2027-r28@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20271014
 DTEND;VALUE=DATE:20271015
 SUMMARY:⏰ Games Ground Berlin 2027 in 4 Wochen – Reise/Ticket klären
@@ -1078,7 +1017,7 @@ URL:https://gamesground.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:games-ground-berlin-2027-r14@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
 SUMMARY:⏰ Games Ground Berlin 2027 in 2 Wochen – Reise/Ticket klären
@@ -1094,7 +1033,7 @@ URL:https://gamesground.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:games-ground-berlin-2027-r7@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:⏰ Games Ground Berlin 2027 in 1 Woche
@@ -1110,7 +1049,7 @@ URL:https://gamesground.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:games-ground-berlin-2027-r1@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271111
 SUMMARY:⏰ Games Ground Berlin 2027 in 1 Tag
@@ -1125,22 +1064,74 @@ LOCATION:Berlin\, DE
 URL:https://gamesground.de/
 END:VEVENT
 BEGIN:VEVENT
-UID:digest-2026-10-06@event-radar
-DTSTAMP:20261201T060351Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-SUMMARY:📬 Event-Radar: Start: 32 Events\, 5 Deadlines
+UID:mistral-applied-ai-hackathon-paris-2027@event-radar
+DTSTAMP:20261215T060328Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:★ Mistral Applied AI Hackathon
 TRANSP:TRANSPARENT
-DESCRIPTION:Event Radar läuft. Alle 2 Wochen kommt hier ein Digest.\n\nN
- ächste ★★★:\n• Iterate Paris AI-Hackathon 15.–16.11. (gratis)\
- n• Global Game Jam 23.–25.1. – Site bis 9.1. wählen\n• Quo Vadis
-  Berlin Feb 2027\n• A MAZE Berlin Mai 2027 (Early-Bird €60)\n• game
- scom Aug 2027\, Bits & Pretzels Sep 2027 (Daten geschätzt)\n\nDiesen Mon
- at: Paris Games Week 22.–25.10.\, Game Connection Europe ~27.10.
+DESCRIPTION:★ hackathon · Paris · kostenlos\n\nEintägiger Solo-Hackat
+ hon bei Mistral in Paris\; eher Studierenden-/Recruiting-Format\, aber Ko
+ ntakte ins Mistral-Team möglich. Eignung für Felician fraglich.\n\nGün
+ stig rein: Kostenlos\, aber bewerbungsbasiert (~50 Plätze)\, Fokus Maste
+ r-Studierende/Absolventen.\n\nDeadlines:\n• 2026-12-24: Bewerbung (lauf
+ ende Prüfung)\n\nhttps://luma.com/mistral-jqs5
+LOCATION:Paris\, FR
+URL:https://luma.com/mistral-jqs5
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral-applied-ai-hackathon-paris-2027-r3@event-radar
+DTSTAMP:20261215T060328Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:⏰ Mistral Applied AI Hackathon in 3 Tagen
+TRANSP:TRANSPARENT
+DESCRIPTION:★ hackathon · Paris · kostenlos\n\nEintägiger Solo-Hackat
+ hon bei Mistral in Paris\; eher Studierenden-/Recruiting-Format\, aber Ko
+ ntakte ins Mistral-Team möglich. Eignung für Felician fraglich.\n\nGün
+ stig rein: Kostenlos\, aber bewerbungsbasiert (~50 Plätze)\, Fokus Maste
+ r-Studierende/Absolventen.\n\nDeadlines:\n• 2026-12-24: Bewerbung (lauf
+ ende Prüfung)\n\nhttps://luma.com/mistral-jqs5
+LOCATION:Paris\, FR
+URL:https://luma.com/mistral-jqs5
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral-applied-ai-hackathon-paris-2027-dl-b9a6ccee@event-radar
+DTSTAMP:20261215T060328Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:🎟 Bewerbung (laufende Prüfung) – Mistral Applied AI Hackatho
+ n
+TRANSP:TRANSPARENT
+DESCRIPTION:★ hackathon · Paris · kostenlos\n\nEintägiger Solo-Hackat
+ hon bei Mistral in Paris\; eher Studierenden-/Recruiting-Format\, aber Ko
+ ntakte ins Mistral-Team möglich. Eignung für Felician fraglich.\n\nGün
+ stig rein: Kostenlos\, aber bewerbungsbasiert (~50 Plätze)\, Fokus Maste
+ r-Studierende/Absolventen.\n\nDeadlines:\n• 2026-12-24: Bewerbung (lauf
+ ende Prüfung)\n\nhttps://luma.com/mistral-jqs5
+LOCATION:Paris\, FR
+URL:https://luma.com/mistral-jqs5
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral-applied-ai-hackathon-paris-2027-dl-b9a6ccee-pre@event-radar
+DTSTAMP:20261215T060328Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:⏰ in 5 Tagen: Bewerbung (laufende Prüfung) – Mistral Applied 
+ AI Hackathon
+TRANSP:TRANSPARENT
+DESCRIPTION:★ hackathon · Paris · kostenlos\n\nEintägiger Solo-Hackat
+ hon bei Mistral in Paris\; eher Studierenden-/Recruiting-Format\, aber Ko
+ ntakte ins Mistral-Team möglich. Eignung für Felician fraglich.\n\nGün
+ stig rein: Kostenlos\, aber bewerbungsbasiert (~50 Plätze)\, Fokus Maste
+ r-Studierende/Absolventen.\n\nDeadlines:\n• 2026-12-24: Bewerbung (lauf
+ ende Prüfung)\n\nhttps://luma.com/mistral-jqs5
+LOCATION:Paris\, FR
+URL:https://luma.com/mistral-jqs5
 END:VEVENT
 BEGIN:VEVENT
 UID:digest-2026-10-06@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:📬 Event-Radar: 3 Termine bestätigt\, 1 korrigiert
@@ -1156,7 +1147,7 @@ DESCRIPTION:Update (Seiten teils nicht erreichbar\, Daten aus Suchtreffern
 END:VEVENT
 BEGIN:VEVENT
 UID:digest-2026-10-15@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:📬 Event-Radar: 2 neu\, diese Woche: Paris Game Biz
@@ -1173,7 +1164,7 @@ DESCRIPTION:Neu:\n• ★★★ Paris Game Biz 20.–21.10. Paris (Publish
 END:VEVENT
 BEGIN:VEVENT
 UID:digest-2026-11-01@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:📬 Event-Radar: Keine neuen Events\, Games Ground diese Woche
@@ -1188,7 +1179,7 @@ DESCRIPTION:Keine neuen Events und keine Datumsänderungen gefunden.\n\nDe
 END:VEVENT
 BEGIN:VEVENT
 UID:digest-2026-11-15@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:📬 Event-Radar: 1 neu\, Bits & Pretzels 2027 bestätigt
@@ -1205,7 +1196,7 @@ DESCRIPTION:Neu:\n• ★ TwitchCon Europe 22.–23.5.2027\, Berlin (Creat
 END:VEVENT
 BEGIN:VEVENT
 UID:digest-2026-12-01@event-radar
-DTSTAMP:20261201T060351Z
+DTSTAMP:20261215T060328Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:📬 Event-Radar: 1 neu (Games Ground 2027)\, sonst ruhig
@@ -1219,5 +1210,27 @@ DESCRIPTION:Neu:\n• ★★★ Games Ground Berlin 2027: voraussichtlich
  in.de\, gamesmarket.global) waren per WebFetch nicht erreichbar\, daher k
  eine Direktverifikation.\nDeadlines in den nächsten 3 Wochen: keine eing
  etragen.
+END:VEVENT
+BEGIN:VEVENT
+UID:digest-2026-12-15@event-radar
+DTSTAMP:20261215T060328Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:📬 Event-Radar: Global Game Jam Termin korrigiert\, 1 neu\, Dead
+ line 24.12.
+TRANSP:TRANSPARENT
+DESCRIPTION:Geändert:\n• ★★★ Global Game Jam 2027: Jam-Fenster is
+ t 25.–31.1.2027 (nicht 23.–25.1.). Paris-Site (Game Jam XP Cube\, La 
+ Gare XP) 29.–31.1.\, kostenlos\, 18+\; Berlin-Site bei Kolibri Games ge
+ listet (Termin noch offen). Jammer-Registrierung seit 1.12. offen.\n\nNeu
+ :\n• ★ Mistral Applied AI Hackathon\, Paris\, 16.1.2027 – kostenlos
+ \, ~50 Plätze\, eher Studierende/Absolventen. Bewerbung bis 24.12.\n\nUn
+ verändert ungeklärt: Tech Open Air 2027\, Games Week Berlin 2027\, Germ
+ anDevDays 2027 (Seite kündigt Registrierung für 2027 an\, ohne Datum). 
+ Quo Vadis Berlin scheint in Games Week Berlin aufgegangen. Games Ground B
+ erlin 2027: 11.–14.11. (berlin.de + Drittseiten konsistent).\nHinweis: 
+ globalgamejam.org und luma.com waren per WebFetch nicht erreichbar – An
+ gaben nur aus Suchergebnissen.\nDeadlines in den nächsten 3 Wochen: Mist
+ ral-Hackathon-Bewerbung 24.12.
 END:VEVENT
 END:VCALENDAR
